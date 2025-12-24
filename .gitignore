@@ -1,22 +1,17 @@
-# .NET
+# Visual Studio
+.vs/
 bin/
 obj/
-*.user
-*.suo
-*.log
 
-# Angular / Node
+# ASP.NET
+appsettings.Development.json
+appsettings.Production.json
+
+# Angular (ONLY these)
 node_modules/
 dist/
 .angular/
 
-# Environment files
-appsettings.Development.json
-appsettings.Production.json
-.env
-
 # OS
-.DS_Store
 Thumbs.db
-
-.vs/
+.DS_Store
