@@ -10,7 +10,6 @@ appsettings.Production.json
 # Angular (ONLY these)
 node_modules/
 dist/
-.angular/
 
 # OS
 Thumbs.db
